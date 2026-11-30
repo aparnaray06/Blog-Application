@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | InkSpace</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body class="auth-page">
+  <header class="navbar"><a class="logo" href="index.html">Ink<span>Space.</span></a>
+    <nav><a href="index.html">Home</a><a href="register.html">Create account</a></nav>
+  </header>
+  <main class="auth-layout">
+    <section class="auth-intro">
+      <p class="eyebrow">WELCOME BACK</p>
+      <h1>Your next idea<br>starts <span>here.</span></h1>
+      <p>Sign in to continue writing and exploring stories.</p>
+    </section>
+    <form id="login-form" class="form-card">
+      <h2>Login</h2>
+      <p class="muted">Welcome back to InkSpace.</p>
+      <label for="login-email">Email address</label><input id="login-email" type="email" placeholder="you@example.com"
+        required>
+      <label for="login-password">Password</label><input id="login-password" type="password"
+        placeholder="Enter your password" required>
+      <button class="button full-width" type="submit">Login</button>
+      <p id="login-message" class="form-message" aria-live="polite"></p>
+      <p class="form-bottom">New here? <a href="register.html">Create an account</a></p>
+    </form>
+  </main>
+</body>
+
+</html>
