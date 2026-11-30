@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://blog-application-997q.onrender.com";
 
 // Registration
 const registerForm = document.getElementById("registerForm");
