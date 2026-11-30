@@ -1,4 +1,3 @@
-
 const API_URL = "https://blog-application-997q.onrender.com";
 
 // Registration
