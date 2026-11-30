@@ -1,21 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Create Blog | InkSpace</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Blog | InkSpace</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
+
 <body>
-  <header class="navbar"><a class="logo" href="index.html">Ink<span>Space.</span></a><nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a></nav></header>
+  <header class="navbar">
+    <a class="logo" href="index.html">Ink<span>Space.</span></a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+    
+  </header>
+
   <main class="editor-wrap">
-    <div class="editor-heading"><p class="eyebrow">SHARE AN IDEA</p><h1>Create a new blog</h1><p class="muted">Write something that might inspire someone.</p></div>
+
+    <div class="editor-heading">
+      
+      <p class="eyebrow">SHARE AN IDEA</p>
+
+      <h1>Create a new blog</h1>
+
+      <p class="muted">Write something that might inspire someone.</p>
+
+    </div>
+    
     <form id="blog-form" class="form-card editor-card">
-      <label for="blog-title">Blog title</label><input id="blog-title" type="text" maxlength="90" placeholder="Give your story a title" required>
-      <label for="blog-category">Category</label><select id="blog-category"><option>Technology</option><option>Learning</option><option>Personal</option><option>Ideas</option><option>Career</option></select>
-      <label for="blog-excerpt">Short description</label><textarea id="blog-excerpt" rows="3" maxlength="180" placeholder="What is your blog about?" required></textarea>
-      <label for="blog-content">Your blog</label><textarea id="blog-content" rows="10" placeholder="Start writing here..." required></textarea>
-      <div class="editor-actions"><a class="text-link" href="dashboard.html">Cancel</a><button class="button" type="submit">Publish blog →</button></div>
+
+      <label for="blog-title">Blog title</label>
+
+      <input id="blog-title" type="text" maxlength="90"
+        placeholder="Give your story a title" required>
+
+      <label for="blog-category">Category</label>
+      
+      <select id="blog-category">
+        <option>Technology</option>
+        <option>Learning</option>
+        <option>Personal</option>
+        <option>Ideas</option>
+        <option>Career</option>
+      </select>
+
+      <label for="blog-excerpt">Short description</label>
+      
+      <textarea id="blog-excerpt" rows="3" maxlength="180"
+        placeholder="What is your blog about?" required>
+      </textarea>
+
+      <label for="blog-content">Your blog</label>
+      
+      <textarea id="blog-content" rows="10"
+        placeholder="Start writing here..." required></textarea>
+
+      <div class="editor-actions">
+        <a class="text-link" href="dashboard.html">Cancel</a>
+        
+        <button class="button"
+          type="submit">Publish blog →</button>
+        </div>
+
       <p id="blog-message" class="form-message" aria-live="polite"></p>
     </form>
   </main>
+  <script src="js/api.js"></script>
 </body>
+
 </html>
+
+
